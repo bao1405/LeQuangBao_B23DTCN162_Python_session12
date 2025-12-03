@@ -1,0 +1,29 @@
+[
+    {
+        "id": "SV001",
+        "ten": "LeQuangBao",
+        "diem_toan": 10.0,
+        "diem_ly": 9.0,
+        "diem_hoa": 10.0,
+        "diem_tb": 9.67,
+        "xep_loai": "Giỏi"
+    },
+    {
+        "id": "SV002",
+        "ten": "LeQuangDuc",
+        "diem_toan": 6.0,
+        "diem_ly": 5.0,
+        "diem_hoa": 3.0,
+        "diem_tb": 4.67,
+        "xep_loai": "Yếu"
+    },
+    {
+        "id": "SV003",
+        "ten": "LEQuangVu",
+        "diem_toan": 7.0,
+        "diem_ly": 5.0,
+        "diem_hoa": 6.0,
+        "diem_tb": 6.0,
+        "xep_loai": "Trung Bình"
+    }
+]
